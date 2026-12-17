@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cornerstone</string>
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_bible">ബൈബിൾ</string>
+    <string name="nav_library">ലൈബ്രറി</string>
+    <string name="nav_profile">പ്രൊഫൈൽ</string>
+</resources>

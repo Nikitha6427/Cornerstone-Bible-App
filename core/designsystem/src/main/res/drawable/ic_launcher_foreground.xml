@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Architectural cornerstone hexagonal stone outline in Antique Gold -->
+    <path
+        android:pathData="M54,22 L80,36.5 L80,68.5 L54,84 L28,68.5 L28,36.5 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#D1BC8A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Open Bible pages curve -->
+    <path
+        android:pathData="M34,64 Q44,57 54,67 Q64,57 74,64"
+        android:strokeWidth="3.2"
+        android:strokeColor="#F3EDDF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Lower open book edge -->
+    <path
+        android:pathData="M36,70 Q45,64 54,73 Q63,64 72,70"
+        android:strokeWidth="2.0"
+        android:strokeColor="#D1BC8A"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Subtle Christian cross centered above the spine -->
+    <path
+        android:pathData="M54,32 L54,58 M45,42 L63,42"
+        android:strokeWidth="3.2"
+        android:strokeColor="#D1BC8A"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cornerstone" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#171F1A</item>
+    </style>
+</resources>

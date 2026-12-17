@@ -1,0 +1,71 @@
+{
+  "generated_at_utc": "2026-12-17T15:40:18.311604+00:00",
+  "translations": {
+    "engwebp": {
+      "books_found": 66,
+      "expected_books": 66,
+      "missing_books": [],
+      "chapters_found": 1189,
+      "verses_found": 31098,
+      "empty_chapters": [],
+      "out_of_order_verses": 0,
+      "warnings": [],
+      "status": "PASS"
+    },
+    "tam2017": {
+      "books_found": 66,
+      "expected_books": 66,
+      "missing_books": [],
+      "chapters_found": 1189,
+      "verses_found": 31103,
+      "empty_chapters": [],
+      "out_of_order_verses": 0,
+      "warnings": [],
+      "status": "PASS"
+    },
+    "hin2017": {
+      "books_found": 66,
+      "expected_books": 66,
+      "missing_books": [],
+      "chapters_found": 1189,
+      "verses_found": 31104,
+      "empty_chapters": [],
+      "out_of_order_verses": 0,
+      "warnings": [],
+      "status": "PASS"
+    },
+    "tel2017": {
+      "books_found": 66,
+      "expected_books": 66,
+      "missing_books": [],
+      "chapters_found": 1189,
+      "verses_found": 31004,
+      "empty_chapters": [],
+      "out_of_order_verses": 0,
+      "warnings": [],
+      "status": "PASS"
+    },
+    "mal": {
+      "books_found": 66,
+      "expected_books": 66,
+      "missing_books": [],
+      "chapters_found": 1189,
+      "verses_found": 31102,
+      "empty_chapters": [],
+      "out_of_order_verses": 0,
+      "warnings": [],
+      "status": "PASS"
+    },
+    "kanirv": {
+      "books_found": 66,
+      "expected_books": 66,
+      "missing_books": [],
+      "chapters_found": 1189,
+      "verses_found": 31031,
+      "empty_chapters": [],
+      "out_of_order_verses": 0,
+      "warnings": [],
+      "status": "PASS"
+    }
+  }
+}
